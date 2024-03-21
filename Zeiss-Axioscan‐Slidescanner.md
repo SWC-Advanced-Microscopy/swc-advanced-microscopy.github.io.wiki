@@ -1,6 +1,6 @@
 
 
-## SYSTEM SPECIFICATIONS:
+## SYSTEM SPECIFICATIONS
 * Fully automated for high throughput 
 * Z-drive with 3mm usable focus range 
 * "Magazine" for 100 slides (size 26x76mm) 
