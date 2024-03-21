@@ -1,6 +1,8 @@
 Location: Room B273
 Serial No: 8100001591
 
+<img src="https://imaging.wehi.edu.au/sites/default/files/2018-05/leica-sp8-bd.jpg" width=200px>
+
 ### Important 
 1. Move the sample stage/arm out of the way from objectives both before/after your session.
 2. Use the correct immersion medium for the objective
