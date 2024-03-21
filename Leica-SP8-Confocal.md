@@ -1,7 +1,7 @@
 Location: Room B273
 Serial No: 8100001591
 
-<img src="https://imaging.wehi.edu.au/sites/default/files/2018-05/leica-sp8-bd.jpg" width=200px>
+<img src="https://imaging.wehi.edu.au/sites/default/files/2018-05/leica-sp8-bd.jpg" width=200px align="right" >
 
 ### Important 
 1. Move the sample stage/arm out of the way from objectives both before/after your session.
