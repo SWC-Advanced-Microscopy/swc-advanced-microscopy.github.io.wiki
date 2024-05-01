@@ -1,6 +1,6 @@
 
 
-## SYSTEM SPECIFICATIONS
+# System Specs
 * Fully automated for high throughput 
 * Z-drive with 3mm usable focus range 
 * "Magazine" for 100 slides (size 26x76mm) 
@@ -18,12 +18,12 @@
 * The power to the camera is not controlled by the button on the AxioScan, so you need to turn off the power at the wall. 
 
 
-**When loading slides in a holder please make sure that:**
+### When loading slides in a holder please make sure that:
 * The cover-slip is hanging over the edge of the slide.
 * The corners of your microscope slide are intact 
 * The slide scanner uses air objectives: make sure slides are clean and not covered in oil
 * Do not cover (e.g. with tape) the small round hole in the slide holder.
-* During loading if the microscope lights flashes red (indicating an error), DO NOT  shut down the machine since the internal robotic arm might crash into a slide.
+* During loading if the microscope lights flashes red (indicating an error), **DO NOT**  shut down the machine since the internal robotic arm might crash into a slide.
 
 ## Usage Hints
 * It is possible to defining slide names and even profiles associated with slides by importing data from an Excel or .csv file.
@@ -61,27 +61,24 @@ The system contains two high-end imaging cameras and one low-quality overview ca
 
 
 ## Bright-Field RGB Camera
-Model: 3CCD Hitachi HV-F202SCL for Axio Scan.Z1 (O)
-
-Effective number of pixels: 1600 x 1200 
-PIxel size: 4.4 μm x 4.4 μm 
-Effective Area: 7.04 mm x 5.28 mm 
-Max frame rate: 30 FPS RGB 
-Dynamic range: 12 bit
-Sensitivity: 2000 Lux/F5.6 
+* Model: 3CCD Hitachi HV-F202SCL for Axio Scan.Z1 (O)
+* Effective number of pixels: 1600 x 1200 
+* Pixel size: 4.4 μm x 4.4 μm 
+* Effective Area: 7.04 mm x 5.28 mm 
+* Max frame rate: 30 FPS RGB 
+* Dynamic range: 12 bit
+* Sensitivity: 2000 Lux/F5.6 
 
 ## Monochrome Fluorescence Camera
-Model: Orca Flash 4.0 V2 for Axio Scan.Z1 (O)
-
-Effective number of pixels: 2048 x 2048
-Pixel size: 6.5 μm x 6.5 μm 
-Effective Area: 13.31 mm x 13.31 mm 
-Spectral range: appr. 250 - 1000 nm 
-Camera Link frame grabber
-Full frame rate: 100 FPS
-Dynamic range: 16 bit
-Quantum efficiency (at 600 nm): > 70% 
-Noise at min EM gain: 1.6 electrons rms
+* Model: Orca Flash 4.0 V2 for Axio Scan.Z1 (O)
+* Effective number of pixels: 2048 x 2048
+* Pixel size: 6.5 μm x 6.5 μm 
+* Effective Area: 13.31 mm x 13.31 mm 
+* Spectral range: appr. 250 - 1000 nm 
+* Full frame rate: 100 FPS
+* Dynamic range: 16 bit
+* Quantum efficiency (at 600 nm): > 70% 
+* Noise at min EM gain: 1.6 electrons rms
 
 
 
