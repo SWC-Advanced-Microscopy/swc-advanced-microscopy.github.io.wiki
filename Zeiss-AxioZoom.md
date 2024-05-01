@@ -1,6 +1,7 @@
 
 [Manufacturer web page](https://www.zeiss.com/microscopy/en/products/light-microscopes/stereo-and-zoom-microscopes/axio-zoom-v16-for-biology.html)
 
+# Filters
 Name on microscope | Filter set # | Excitation (nm) | Beam splitter | Emission (nm) | Example fluorophores for cube
 -- | -- | -- | -- | -- | --
 DAPI| [49](https://www.micro-shop.zeiss.com/en/us/shop/filterAssistant/filtersets/488049-9901-000) | 365 | 395 | 395-495 | DAPI, Dylight 350, Alexa 350, Hoechst, BFP
@@ -8,9 +9,7 @@ GFP | [38](https://www.micro-shop.zeiss.com/en/us/shop/filterAssistant/filterset
 mRFP | [63](https://www.micro-shop.zeiss.com/en/us/shop/filterAssistant/filtersets/489063-0000-000) | 550-600 | 590 | 567-691 | Alexa 568, Cy3, tdTomato, DsRed, mCherry, mRFP, TRITC
 Cy5 | [50](https://www.micro-shop.zeiss.com/en/us/shop/filterAssistant/filtersets/488050-9901-000) | 610-670 | 660 | 590-670 | Alexa 647/660, Cy5, TO-PRO-3
 
-
-
-
+# Objectives
 Magnification | Numerical Aperture | Field of view minimum zoom (mm) | Field of view maximum zoom (mm) | Resolution minimum zoom (um/pixel) | Resolution maximum zoom (um/pixel)
 -- | -- | -- | -- | -- | --
 1x | 0.25 | 11.2X  (23x23) | 17.9X (1.4x1.4) | 11.2X (14) | 17.9X (0.7)
