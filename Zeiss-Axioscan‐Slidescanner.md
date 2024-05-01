@@ -7,7 +7,6 @@
 * Precision scanning stage 300x100mm
 * Light source for bright field: Vis-LED
 * Light source for fluorescence: HXP 120 V (D) for fixed samples
-* Software: Zen 2.3 
 
 ## Important Notices
 * All old scan profiles are in: C:\OLD_SCAN_PROFILES
