@@ -16,7 +16,7 @@
 * Laser Set: Super Continuum &ldquo;White Light Laser&rdquo; (470-670nm) + 405 &amp; 442nm CW
 * Linear Unmixing (Available during acquisition &ndash; Real time fluorescence unmixing
 * Configurable USB Control Panel
-* Hyper Detectors (can be used for photon counting)
+* Three detectors: 2x [HyD](https://www.leica-microsystems.com/science-lab/life-science/power-hyd-detectors/) and 1x PMT. The HyDs can be used for photon counting. 
 * Built-in deconvolution option via Huygens.
 
 ### Overview
