@@ -108,7 +108,6 @@ Noise at min EM gain: 1.6 electrons rms
 
 So if you want quick overview scans of the "where is my fluorescence" sort you should use the 5x with 4x4 binning. That will give 3.5 microns per pixel. For counting somata the 10x with 4x4 binning will work. There are few reasons to ever use the 20x. The 40x should not be used it all and will be removed soon. 
 
-Other
-Serial number: 8580362113
-
-Bulbs: HXP R 120W/45C VIS
+## Other
+* Serial number: 8580362113
+* Bulbs: HXP R 120W/45C VIS
