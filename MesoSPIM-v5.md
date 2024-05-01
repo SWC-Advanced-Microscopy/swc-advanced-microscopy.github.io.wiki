@@ -57,6 +57,7 @@ Zoom | FoV | Pixel Size
 5.00 |  2.62 | 0.0013
 6.3  |  2.12 | 0.0010
 
+The NA varies with Zoom: NA = 0.075 at 1× zoom and NA = 0.22 at 4× zoom. The change in NA keeps pace with magnification so the image does not dim up to about zoom 4. Beyond zoom 4 the NA no longer increases so the image dims. NA 0.22 corresponds to a lateral resolution of about 1.4 microns.
 
 # Useful links
 
