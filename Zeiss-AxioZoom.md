@@ -1,7 +1,7 @@
 
 [Manufacturer web page](https://www.zeiss.com/microscopy/en/products/light-microscopes/stereo-and-zoom-microscopes/axio-zoom-v16-for-biology.html)
 
-# Filters
+# Filter Cubes
 Name on microscope | Filter set # | Excitation (nm) | Beam splitter | Emission (nm) | Example fluorophores for cube
 -- | -- | -- | -- | -- | --
 DAPI| [49](https://www.micro-shop.zeiss.com/en/us/shop/filterAssistant/filtersets/488049-9901-000) | 365 | 395 | 395-495 | DAPI, Dylight 350, Alexa 350, Hoechst, BFP
