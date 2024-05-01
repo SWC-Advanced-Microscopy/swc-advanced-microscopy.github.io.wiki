@@ -1,6 +1,7 @@
 # Overview
 We have [mesoSPIM](http://mesospim.org/) v5 lightsheet designed by Fabian Voigt in the Helmchen Lab, Zurich. The system is based around an Olympus zoom macroscope and is ideal for screening large numbers of samples and visualising sparse cell populations, plaques, or blood vessels. The system is unsuited for samples where resolutions of about a micron or better are needed. Images acquired on a [Hamamatsu ORCA Flash 4.0](https://www.hamamatsu.com/us/en/product/type/C13440-20CU/index.html). Two [iChrome MLE](https://www.toptica.com/products/multi-laser-engines/ichrome-mle/) laser launches provide excitation wavelengths of 488 nm, 561 nm, 640 nm, and 685 nm. Emitted light is filtered using a [10 position Ludl filter wheel](https://ludl.com/?portfolio=filter-wheels). Open source Python code runs the microscope.
 
+<img src="https://github.com/SWC-Advanced-Microscopy/facility_webpage/assets/5427811/f985f44e-07e7-48b7-911a-f56290d4a5b5" width=650 px>
 
 
 # Basic Usage 
