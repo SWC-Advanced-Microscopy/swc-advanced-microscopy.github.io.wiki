@@ -17,6 +17,7 @@ We have [mesoSPIM](http://mesospim.org/) v5 lightsheet designed by Fabian Voigt 
 
 # System Details
 
+## Filters
 Pos. | Use | Filter ID
 -- | -- | --
 1 | Quad line | ZET405/488/561/640mv2
@@ -39,6 +40,22 @@ The following filters are available but not installed in the wheel:
 [FF01-509/22](https://www.semrock.com/filterdetails.aspx?id=ff01-482/35-25), 
 [FF01-482/35](https://www.semrock.com/filterdetails.aspx?id=ff01-482/35-25).
 
+## Zooms
+The MesoSPIM uses an Olympus macroscope zoom body. A stepper motor turns the zoom knob via the software. The zooms correspond to the following pixel sizes.
+
+Zoom | FoV | Pixel Size
+-- | -- | --
+0.63 | 21.56 | 0.0105
+0.80 | 16.86 | 0.0082
+1.00 | 13.42 | 0.0066
+1.25 | 10.79 | 0.0053
+1.60 |  8.36 | 0.0041
+2.00 |  6.69 | 0.0033
+2.50 |  5.34 | 0.0026
+3.20 |  4.16 | 0.0020
+4.00 |  3.29 | 0.0016
+5.00 |  2.62 | 0.0013
+6.3  |  2.12 | 0.0010
 
 
 # Useful links
