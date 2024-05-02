@@ -7,7 +7,7 @@ Registration of brains to the Allen Atlas is automated and works well for sample
 
 
 
-# How to cite the equipment?
+# How to cite the equipment
 The serial section equipment in the facility are not yet associated with a methods paper. You can cite using DOIs for the software repositories:
 
 * **BakingTray acquisition software**: [GitHub link](https://github.com/SWC-Advanced-Microscopy/BakingTray), [DOI](https://zenodo.org/badge/latestdoi/96208671)
