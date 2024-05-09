@@ -13,7 +13,7 @@
 
 
 ## Bandpass filters
-| Chan #  | "Color"  | Dichroic range (nominal) | Band-pass filter |
+| Chan #  | "Color"  | Filter range (nominal) | Band-pass filter |
 | ---- | ---- | ---- | ---- |
 |1 | Far red | ~700 – 635 nm ([Brightline 676/29](https://ahf.de/en/products/spectral-analysis-photonic/optical-filters/individual-filters/bandpass-filters/600-699-nm/676-29-brightline-hc/F39-676)) | 700-661 nm |
 |2 | Red | 635 – 565 nm ([Chroma 605/70m](https://www.chroma.com/products/parts/et605-70m)) | 640 – 570 nm (21/02/2019) |
