@@ -1,6 +1,4 @@
-# BrainSaw 1
-
-## Specs
+# Specs
 * Excitation: MaiTai eHP DS (usable range ~750 to 1040 nm)
 * Laser modulation: Conoptics Pockel's cell
 * Detection: Four PMT channels. [Hamamatsu R10699 multialkali](https://www.hamamatsu.com/resources/pdf/etd/R10699_TPMS1074E.pdf). 
@@ -8,13 +6,13 @@
 * Scanhead: 8 kHz resonant scanner optically coupled to galvo
 
 
-## Filters
-### Dichroic pass bands 
+# Filters
+## Dichroic pass bands 
 * [FF635-Di01](https://www.idex-hs.com/store/product-detail/ff635_di01_25x36/fl-006868): long pass splits red from far red.
 * [DMSP-490R](https://www.thorlabs.com/thorproduct.cfm?partnumber=DMSP490R): short pass to split green from blue.
 
 
-### Bandpass filters
+## Bandpass filters
 | Chan #  | "Color"  | Dichroic range (nominal) | Band-pass filter |
 | ---- | ---- | ---- | ---- |
 |1 | Far red | ~700 – 635 nm ([Brightline 676/29](https://ahf.de/en/products/spectral-analysis-photonic/optical-filters/individual-filters/bandpass-filters/600-699-nm/676-29-brightline-hc/F39-676)) | 700-661 nm |
