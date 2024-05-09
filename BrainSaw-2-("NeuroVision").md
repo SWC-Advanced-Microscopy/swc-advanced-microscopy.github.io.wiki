@@ -1,6 +1,4 @@
-# BrainSaw 2 ("NeuroVision")
-
-## Specs
+# Specs
 * Excitation: Chameleon (usable range ~780 to 1040 nm) 
 * Laser modulation: Conoptics Pockel's cell
 * Detection: Three PMT channels. [Hamamatsu R10699 multialkali](https://www.hamamatsu.com/resources/pdf/etd/R10699_TPMS1074E.pdf).
@@ -10,7 +8,7 @@
 * Vibratome: Leica VT1000
 
 
-## Filters
+# Filters
 | Chan # | "Name" | Filter |
 |---- | ---- | ---- |
 | 1 | empty | |  
