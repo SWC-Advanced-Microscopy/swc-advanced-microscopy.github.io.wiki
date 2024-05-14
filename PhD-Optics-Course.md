@@ -1,4 +1,4 @@
-During our PhD optics course students learn how microscopes work from the ground up. 
+During our [PhD optics course](https://github.com/SWC-Advanced-Microscopy/SWC_Optics_Course_Practicals) students learn how microscopes work from the ground up. 
 Starting with the basics of image formation with a single lens, we will build up to more complex lens systems, fluorescence, and two photon imaging. 
 By the end of course we build a two photon microscope and use it to image Calcium activity.
 
