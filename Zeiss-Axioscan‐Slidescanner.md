@@ -89,7 +89,7 @@ The system contains two high-end imaging cameras and one low-quality overview ca
 | Plan-Apochromat | 10x / 0.45 | 0.61 | 0.75 | 0.5 mm | air | 2.1 mm |
 | Plan-Apochromat | 20x / 0.8 | 0.42 | 0.325 | 0.25 mm | air | 0.55 mm |
 
-
+Note the system is operating below Nyquist. i.e. the number of microns per pixel is not less than half the Rayleigh resolution value. This is unlikely to present a problem, given the typical use cases of the system. 
 
 
 ## Filtersets
