@@ -31,6 +31,19 @@ Contact Rob via SWC Slack and provide the following information:
  * Once trained, book sessions via [PPMS](https://ppms.eu/ucl-swc/?Imaging). Expect that you will need about about 10 to 12 hours per brain for cell counting and about 6 to 8 hours for bulk projections or electrode tracks.
 
 
+
+
+# Data Storage
+Serial section data are stored temporarily at: `/mnt/data/BakingTrayStacks` on the analysis PC, `joiner`. 
+If you have been inducted on the serial section microscopes then there should be a `ceph<` mount point set up for you. 
+You will need to remount `ceph` after a reboot of `joiner`. 
+You do not need admin rights to the machine. You can mount it locally at the machine or SSH to it then mount it. 
+You can also use mounted shares by others in your group: `df -h` will list all mount points.
+
+The shared `ceph` drives are at: `/mnt/ceph/SWC_USER_NAME` and you can check if you have a mount point at all by issuing `ls -l /mnt/ceph`
+
+
+
 # Citing
 The serial section equipment in the facility are not yet associated with a methods paper. You can cite using DOIs for the software repositories:
 
