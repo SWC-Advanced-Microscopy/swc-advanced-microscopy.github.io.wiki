@@ -105,5 +105,5 @@ Note the system is operating below Nyquist. i.e. the number of microns per pixel
 So if you want quick overview scans of the "where is my fluorescence" sort you should use the 5x with 4x4 binning. That will give 3.5 microns per pixel. For counting somata the 10x with 4x4 binning will work. The 20x will provide brighter images at the cost of longer acquisition times. 
 
 ## Other
-* Serial number: 8580362113
+* Serial number: 4631000402
 * Bulbs: HXP R 120W/45C VIS
