@@ -28,14 +28,13 @@
 * It is possible to defining slide names and even profiles associated with slides by importing data from an Excel or .csv file.
 * Profiles that lead to very long acquisition times are probably doing so because of focus map parameters that are excessively thorough. 
 * Saving the data using Zen's lossy compression (jpeg xr) at 85% has been shown to produce results almost indistinguishable from lossless compression. 
-* The 40x will work poorly with a thicker sample because depth of field is so small that a lot of out of focus stuff is present. Remember: this microscope is not a confocal!
 * Avoid auto-exposure with fluorescence imaging, it tends to produce odd results and makes quantification impossible. 
 
 
 ## General Analysis Options
 In addition to the usual suspects, such as Fiji and Icy, you should be aware of:
 * [QuPath](https://qupath.github.io/)
-* [Zen](https://www.zeiss.com/microscopy/int/products/microscope-software/zen-lite.html)
+* [Zen](https://www.zeiss.com/microscopy/int/products/microscope-software/zen-lite.html) 3.8
 * [cellpose](https://www.nature.com/articles/s41592-020-01018-x) and [StarDist](https://github.com/stardist/stardist) for identifying somata
 
 
