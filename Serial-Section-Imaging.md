@@ -18,14 +18,15 @@ If you are generating no more than about a brain a month or rarely have brains t
 Initial training on the serial section systems takes about 10 hours: typically there are 5 training sessions spread across 3 or 4 days. These are booked in a block in advance to ensure they take place in close succession. Each session takes about 90 minutes plus another hour or two  to discuss data handling and pre-processing (compressing data, transferring to server, registering, etc). You will need a minimum of 5 brains for initial training but we can get through up to about a dozen or so if you have them. After these initial sessions you will book the equipment yourself and run samples under supervision until you feel confident to run independently. The training process is time consuming because imaging is obviously a destructive process so you only get one chance to correctly set up the sample.
 
 ## How to sign up
-Contact Rob via SWC Slack and provide the following information:
+Firstly, if you've not done so already, start an account on the [PPMS booking system](https://swc-advanced-microscopy.github.io/facility_webpage/faq/). Then contact Rob via SWC Slack and provide the following information:
  * Which lab are you in?
  * What is your role and who are you working with?
  * If you are here as intern, masters student, or similar how long are you staying?
  * How many brains do you expect to serial section every month?
- * Describe briefly what are the main things you want to image and quantify. e.g. count cells with rabies tracing, or map electrode tracks. 
- * If you've not done so already, start an account on the [PPMS booking system](https://swc-advanced-microscopy.github.io/facility_webpage/faq/).
- * Your brains must be *well perfused* and *undamaged*, or they will not register well to the atlas.  See below.
+ * Describe briefly what are the main things you want to image and quantify. e.g. count cells with rabies tracing, or map electrode tracks.
+
+### Next steps
+ * Your brains must be *well perfused* and *undamaged*, or they will not register well to the atlas.
  * Review the acquisition software [user guide](https://bakingtray.mouse.vision/users/user_guide) before your first training session.
  * If you are unfamiliar with the Linux command line, please [read this guide](https://stitchit.mouse.vision/further-reading/useful-linux-commands) and try to get a little experience before training. You will need to use the command line to post-process your data. 
  * Once trained, book sessions via [PPMS](https://ppms.eu/ucl-swc/?Imaging). Expect that you will need about about 10 to 12 hours per brain for cell counting and about 6 to 8 hours for bulk projections or electrode tracks.
@@ -35,7 +36,7 @@ Contact Rob via SWC Slack and provide the following information:
 
 # Data Storage
 Serial section data are stored temporarily at: `/mnt/data/BakingTrayStacks` on the analysis PC, `joiner`. 
-If you have been inducted on the serial section microscopes then there should be a `ceph<` mount point set up for you. 
+If you have been inducted on the serial section microscopes then there should be a `ceph` mount point set up for you. 
 You will need to remount `ceph` after a reboot of `joiner`. 
 You do not need admin rights to the machine. You can mount it locally at the machine or SSH to it then mount it. 
 You can also use mounted shares by others in your group: `df -h` will list all mount points.
