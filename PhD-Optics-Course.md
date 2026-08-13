@@ -5,11 +5,11 @@ By the end of course we build a two photon microscope and use it to image Calciu
 ## Lectures
 * Light, Image Formation, and Lenses
 * Resolution 
-* Noise [[Slides](https://wiki.ucl.ac.uk/download/attachments/99881532/SWC_2018_detectors_noise.pptx?version=1&modificationDate=1539866351000&api=v2)]
+* Noise
 * Fluorescence
 * Confocal and Scanning
 * DAQ intro
-* Scanning tute 
+* Scanning 
 
 ## Practicals
 * Basic optics
